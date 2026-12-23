@@ -1,0 +1,5 @@
+Map outlines in maps/*.json are made from Natural Earth 5.1, simplified and
+partly regrouped for this plugin.
+
+Natural Earth is in the public domain: https://www.naturalearthdata.com
+No permission is needed to use it. Made with Natural Earth.

@@ -1,0 +1,27 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "fluko-maps/map",
+    "title": "Region map",
+    "category": "widgets",
+    "icon": "location-alt",
+    "description": "A map of the world or a country with colored regions, hints and links.",
+    "keywords": ["map", "region", "country"],
+    "textdomain": "fluko-region-maps",
+    "attributes": {
+        "mapId": {
+            "type": "integer",
+            "default": 0
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"],
+        "spacing": {
+            "margin": true,
+            "padding": true
+        }
+    },
+    "editorScript": "fluko-maps-block",
+    "style": "fluko-maps-storefront"
+}

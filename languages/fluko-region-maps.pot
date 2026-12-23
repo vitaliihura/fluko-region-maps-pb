@@ -1,0 +1,2318 @@
+# Copyright (C) 2026 Vitalii Hura
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fluko Region Maps 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluko-region-maps\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T10:08:27+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fluko-region-maps\n"
+
+#. Plugin Name of the plugin
+#: fluko-region-maps.php
+msgid "Fluko Region Maps"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fluko-region-maps.php
+msgid "https://github.com/vitaliihura/fluko-region-maps-pb"
+msgstr ""
+
+#. Description of the plugin
+#: fluko-region-maps.php
+msgid "Interactive maps of the world and countries by region: colors, hints, links, markers, CSV and Google Sheets. No requests from visitors to other sites."
+msgstr ""
+
+#. Author of the plugin
+#: fluko-region-maps.php
+msgid "Vitalii Hura"
+msgstr ""
+
+#. Author URI of the plugin
+#: fluko-region-maps.php
+msgid "https://vitaliihura.com"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:68
+#: src/Admin/MapsTab.php:81
+#: src/Kernel/Admin/Diagnostics.php:483
+#: src/Kernel/Health/ErrorNotice.php:106
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:80
+msgid "Choose at least one map."
+msgstr ""
+
+#. translators: 1: number of transferred maps, 2: number of chosen maps.
+#: src/Admin/ImportScreen.php:83
+#, php-format
+msgid "Transferred %1$d of %2$d maps. Try again with the rest."
+msgstr ""
+
+#. translators: %d: number of maps.
+#: src/Admin/ImportScreen.php:86
+#, php-format
+msgid "%d map is transferred. Now replace the old shortcode on pages with the new one."
+msgid_plural "%d maps are transferred. Now replace the old shortcodes on pages with the new ones."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportScreen.php:97
+#: src/Admin/SettingsPage.php:126
+#: src/Admin/Thumbnail.php:51
+msgid "You are not allowed to open this page."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:119
+#: src/Admin/MapsTab.php:150
+#: src/Admin/MapsTab.php:165
+msgid "Transfer from MapGeo"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:120
+msgid "Regions with their colors, hints and links and all markers become new maps here. Hints keep bold, italic and links, hover colors stay behind. Nothing changes in MapGeo."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:122
+#: src/Admin/MapEditor.php:65
+#: src/Admin/MapsTab.php:146
+#: src/Admin/NewMapScreen.php:41
+msgid "Back to the maps"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:125
+msgid "There are no MapGeo maps on this site."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:130
+#: src/Admin/MapsTab.php:194
+#: src/Admin/NewMapScreen.php:57
+#: src/Frontend/ElementorWidget.php:86
+#: assets/dist/block.js:1
+msgid "Map"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:131
+msgid "What to check"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:132
+msgid "New shortcode"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:146
+msgid "Transfer the chosen maps"
+msgstr ""
+
+#. translators: %s: name of a MapGeo map, for example ukCountiesLow.
+#: src/Admin/ImportScreen.php:189
+msgid "The map has no country, there is nothing to transfer."
+msgstr ""
+
+#. translators: %s: name of a MapGeo map, for example ukCountiesLow.
+#: src/Admin/ImportScreen.php:189
+#, php-format
+msgid "This plugin has no map like \"%s\", so it cannot be transferred."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:192
+msgid "Everything transfers"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:205
+#: src/Admin/MapEditor.php:76
+#: src/Admin/MapsTab.php:226
+msgid "Copy"
+msgstr ""
+
+#. translators: %s: shortcode of the MapGeo map.
+#: src/Admin/ImportScreen.php:210
+#, php-format
+msgid "Instead of %s"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:213
+msgid "Open the map"
+msgstr ""
+
+#. translators: 1: names of regions, 2: number of regions not named.
+#. translators: 1: names of pages, 2: how many more.
+#: src/Admin/ImportScreen.php:282
+#: src/Admin/UsageText.php:34
+#, php-format
+msgid "%1$s and %2$d more"
+msgid_plural "%1$s and %2$d more"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportScreen.php:291
+msgid "Not on our map, skipped:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:292
+msgid "Listed more than once, the last entry counts:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:293
+msgid "Tables, videos and pictures from other sites leave the hints, the text stays:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:294
+msgid "The hint is too long and will be cut:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:295
+msgid "Opens an address that is not a link, no link is set:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:296
+msgid "A color could not be read, the usual one is used."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:297
+msgid "Shows content on click, only links transfer:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:298
+msgid "Some links opened in a new tab, now all of them will."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:299
+msgid "Groups of regions become separate regions with the same data."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:300
+msgid "Some regions were hidden, here the whole map is visible."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:301
+msgid "It was a world map with borders as one country sees them. Compare disputed areas."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:302
+msgid "Ranges of values become groups with the same colors. A new value does not move a region to another group."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:303
+msgid "Colors depended on data outside the map, regions get the usual color."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:304
+msgid "Data came from an outside table, for example Google Sheets. Only what is stored in the map transfers, upload the rest as CSV."
+msgstr ""
+
+#. translators: %d: number of markers.
+#: src/Admin/ImportScreen.php:306
+#, php-format
+msgid "%d marker with an icon or a picture becomes a usual pin."
+msgid_plural "%d markers with an icon or a picture become usual pins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportScreen.php:307
+msgid "Outside this map, visitors will not see these markers:"
+msgstr ""
+
+#: src/Admin/ImportScreen.php:308
+msgid "Regions had texts of an own kind on them, choose other labels in the editor."
+msgstr ""
+
+#. translators: %d: number of labels.
+#: src/Admin/ImportScreen.php:310
+#, php-format
+msgid "%d label does not transfer."
+msgid_plural "%d labels do not transfer."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of lines.
+#: src/Admin/ImportScreen.php:312
+#, php-format
+msgid "%d line does not transfer."
+msgid_plural "%d lines do not transfer."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of maps.
+#: src/Admin/ImportScreen.php:314
+#, php-format
+msgid "%d map drawn on top does not transfer."
+msgid_plural "%d maps drawn on top do not transfer."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/ImportScreen.php:315
+msgid "A click no longer opens a map of the region."
+msgstr ""
+
+#: src/Admin/ImportScreen.php:316
+msgid "The description of the map stays behind."
+msgstr ""
+
+#: src/Admin/MapEditor.php:50
+msgid "This map does not exist or is in the trash."
+msgstr ""
+
+#: src/Admin/MapEditor.php:58
+msgid "The editor needs JavaScript. The map on the site works without it."
+msgstr ""
+
+#: src/Admin/MapEditor.php:62
+#: src/Admin/MapEditor.php:273
+#: src/Admin/NewMapScreen.php:45
+#: src/Admin/NewMapScreen.php:142
+msgid "Name"
+msgstr ""
+
+#: src/Admin/MapEditor.php:69
+msgid "What to edit"
+msgstr ""
+
+#: src/Admin/MapEditor.php:70
+#: src/Admin/MapEditor.php:176
+#: assets/dist/manage.js:5
+msgid "Regions"
+msgstr ""
+
+#: src/Admin/MapEditor.php:70
+#: src/Admin/MapEditor.php:254
+#: src/Admin/MapEditor.php:262
+#: src/Admin/MapEditor.php:468
+msgid "Markers"
+msgstr ""
+
+#: src/Admin/MapEditor.php:70
+msgid "Table"
+msgstr ""
+
+#: src/Admin/MapEditor.php:70
+#: src/Admin/MapEditor.php:313
+msgid "Google Sheets"
+msgstr ""
+
+#: src/Admin/MapEditor.php:70
+msgid "Appearance"
+msgstr ""
+
+#: src/Admin/MapEditor.php:87
+#: templates/map.php:87
+msgid "Zoom in"
+msgstr ""
+
+#: src/Admin/MapEditor.php:88
+#: templates/map.php:88
+msgid "Zoom out"
+msgstr ""
+
+#: src/Admin/MapEditor.php:89
+#: templates/map.php:89
+msgid "Show the whole map"
+msgstr ""
+
+#: src/Admin/MapEditor.php:92
+#: templates/map.php:111
+msgid "Legend"
+msgstr ""
+
+#: src/Admin/MapEditor.php:93
+msgid "Click a region to edit it. Hold Ctrl or Shift to choose several."
+msgstr ""
+
+#: src/Admin/MapEditor.php:94
+msgid "Click the map to add a marker. Drag a marker to move it."
+msgstr ""
+
+#: src/Admin/MapEditor.php:105
+#: assets/dist/manage.js:1
+msgid "All changes saved"
+msgstr ""
+
+#: src/Admin/MapEditor.php:106
+#: src/Kernel/Admin/Diagnostics.php:121
+#: src/Kernel/Admin/Diagnostics.php:219
+msgid "Save"
+msgstr ""
+
+#: src/Admin/MapEditor.php:173
+#: src/Admin/MapEditor.php:359
+#: templates/map.php:152
+msgid "Find a region"
+msgstr ""
+
+#: src/Admin/MapEditor.php:177
+msgid "No region with this name."
+msgstr ""
+
+#: src/Admin/MapEditor.php:181
+#: assets/dist/manage.js:4
+msgid "No region chosen"
+msgstr ""
+
+#: src/Admin/MapEditor.php:182
+msgid "Deselect"
+msgstr ""
+
+#: src/Admin/MapEditor.php:184
+msgid "Choose regions on the map or in the list. A color or a hint given to several regions goes to all of them."
+msgstr ""
+
+#: src/Admin/MapEditor.php:188
+msgid "Highlight on the map"
+msgstr ""
+
+#: src/Admin/MapEditor.php:191
+#: src/Admin/MapEditor.php:371
+#: assets/dist/manage.js:5
+msgid "Value"
+msgstr ""
+
+#: src/Admin/MapEditor.php:193
+msgid "A number. It sets the color and shows in the hint."
+msgstr ""
+
+#: src/Admin/MapEditor.php:199
+#: src/Admin/MapEditor.php:291
+msgid "Own color"
+msgstr ""
+
+#: src/Admin/MapEditor.php:201
+msgid "Color of the region"
+msgstr ""
+
+#: src/Admin/MapEditor.php:203
+#: src/Admin/MapEditor.php:374
+#: assets/dist/manage.js:5
+msgid "Text of the hint"
+msgstr ""
+
+#: src/Admin/MapEditor.php:205
+#: src/Admin/MapEditor.php:226
+#: src/Admin/MapEditor.php:284
+#: src/Admin/MapEditor.php:375
+#: assets/dist/manage.js:5
+msgid "Link"
+msgstr ""
+
+#: src/Admin/MapEditor.php:211
+msgid "Clear the data"
+msgstr ""
+
+#: src/Admin/MapEditor.php:224
+msgid "Bold"
+msgstr ""
+
+#: src/Admin/MapEditor.php:225
+msgid "Italic"
+msgstr ""
+
+#: src/Admin/MapEditor.php:231
+#: assets/dist/manage.js:1
+msgid "Add a picture"
+msgstr ""
+
+#: src/Admin/MapEditor.php:232
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/MapEditor.php:242
+#: src/Admin/MapEditor.php:243
+#: src/Admin/MapEditor.php:372
+#: assets/dist/manage.js:5
+msgid "Group"
+msgstr ""
+
+#: src/Admin/MapEditor.php:244
+msgid "Groups give colors a name in the legend. Create them on the Appearance tab."
+msgstr ""
+
+#: src/Admin/MapEditor.php:255
+msgid "Add a marker"
+msgstr ""
+
+#: src/Admin/MapEditor.php:257
+msgid "Branches, shops, dealers: a marker shows a name and an address and can lead to a page."
+msgstr ""
+
+#: src/Admin/MapEditor.php:259
+msgid "Find a marker"
+msgstr ""
+
+#: src/Admin/MapEditor.php:263
+msgid "No marker with this name."
+msgstr ""
+
+#: src/Admin/MapEditor.php:265
+#: src/Admin/MapEditor.php:353
+msgid "Download CSV"
+msgstr ""
+
+#: src/Admin/MapEditor.php:266
+#: src/Admin/MapEditor.php:354
+#: src/Admin/MapEditor.php:511
+msgid "Upload CSV"
+msgstr ""
+
+#: src/Admin/MapEditor.php:277
+msgid "Latitude and longitude"
+msgstr ""
+
+#: src/Admin/MapEditor.php:279
+msgid "Click the map, or paste the numbers or a link from an online map."
+msgstr ""
+
+#: src/Admin/MapEditor.php:280
+msgid "This place is outside the map, visitors will not see the marker."
+msgstr ""
+
+#: src/Admin/MapEditor.php:282
+msgid "Address or other text"
+msgstr ""
+
+#: src/Admin/MapEditor.php:293
+msgid "Color of the marker"
+msgstr ""
+
+#: src/Admin/MapEditor.php:298
+msgid "Delete the marker"
+msgstr ""
+
+#: src/Admin/MapEditor.php:308
+msgid "Sheet with regions"
+msgstr ""
+
+#: src/Admin/MapEditor.php:308
+msgid "Columns: Region, Value, Group, Color, Text, Link, Image. Regions that are not in the sheet are not highlighted."
+msgstr ""
+
+#: src/Admin/MapEditor.php:309
+msgid "Sheet with markers"
+msgstr ""
+
+#: src/Admin/MapEditor.php:309
+msgid "Columns: Name, Latitude, Longitude, Address, Group, Color, Link, Image. The sheet replaces the markers of the map."
+msgstr ""
+
+#: src/Admin/MapEditor.php:314
+msgid "Keep the data in a sheet and the map follows it. Open the sheet to anyone with the link and paste the link here. If Google does not answer, the map keeps its data."
+msgstr ""
+
+#: src/Admin/MapEditor.php:324
+msgid "Update the map"
+msgstr ""
+
+#: src/Admin/MapEditor.php:326
+msgid "Every hour"
+msgstr ""
+
+#: src/Admin/MapEditor.php:326
+msgid "Once a day"
+msgstr ""
+
+#: src/Admin/MapEditor.php:326
+msgid "Only with the button below"
+msgstr ""
+
+#: src/Admin/MapEditor.php:337
+msgid "Get the data now"
+msgstr ""
+
+#: src/Admin/MapEditor.php:349
+msgid "All regions"
+msgstr ""
+
+#: src/Admin/MapEditor.php:350
+msgid "Download the table, fill it in a spreadsheet and upload it back."
+msgstr ""
+
+#: src/Admin/MapEditor.php:364
+msgid "Highlighted only"
+msgstr ""
+
+#: src/Admin/MapEditor.php:370
+msgid "Region"
+msgstr ""
+
+#: src/Admin/MapEditor.php:373
+#: src/Admin/MapEditor.php:470
+#: assets/dist/manage.js:5
+msgid "Color"
+msgstr ""
+
+#: src/Admin/MapEditor.php:405
+msgid "Colors"
+msgstr ""
+
+#: src/Admin/MapEditor.php:407
+msgid "Highlighted"
+msgstr ""
+
+#: src/Admin/MapEditor.php:408
+msgid "Other regions"
+msgstr ""
+
+#: src/Admin/MapEditor.php:409
+msgid "Borders"
+msgstr ""
+
+#: src/Admin/MapEditor.php:413
+msgid "Color by value"
+msgstr ""
+
+#: src/Admin/MapEditor.php:414
+msgid "Works for regions that have a value and no color of their own."
+msgstr ""
+
+#: src/Admin/MapEditor.php:417
+msgid "Lowest"
+msgstr ""
+
+#: src/Admin/MapEditor.php:418
+msgid "Highest"
+msgstr ""
+
+#: src/Admin/MapEditor.php:420
+msgid "Steps"
+msgstr ""
+
+#: src/Admin/MapEditor.php:429
+msgid "How to divide"
+msgstr ""
+
+#: src/Admin/MapEditor.php:431
+msgid "Equal ranges"
+msgstr ""
+
+#: src/Admin/MapEditor.php:432
+msgid "Equal number of regions"
+msgstr ""
+
+#: src/Admin/MapEditor.php:434
+msgid "Choose the second one when a few regions are far ahead of the rest."
+msgstr ""
+
+#: src/Admin/MapEditor.php:437
+msgid "Unit after the number"
+msgstr ""
+
+#: src/Admin/MapEditor.php:443
+msgid "Groups and legend"
+msgstr ""
+
+#: src/Admin/MapEditor.php:444
+msgid "Tell visitors what colors mean, for example \"Office\" and \"Opens soon\". Then choose a group for a region or a marker."
+msgstr ""
+
+#: src/Admin/MapEditor.php:447
+msgid "Add a group"
+msgstr ""
+
+#: src/Admin/MapEditor.php:448
+msgid "Show the legend"
+msgstr ""
+
+#: src/Admin/MapEditor.php:449
+msgid "Buttons to show markers of one group"
+msgstr ""
+
+#: src/Admin/MapEditor.php:453
+msgid "Labels on the map"
+msgstr ""
+
+#: src/Admin/MapEditor.php:456
+msgid "What to write on regions"
+msgstr ""
+
+#: src/Admin/MapEditor.php:458
+msgid "Nothing"
+msgstr ""
+
+#: src/Admin/MapEditor.php:458
+msgid "Names"
+msgstr ""
+
+#: src/Admin/MapEditor.php:458
+msgid "Codes, for example TX"
+msgstr ""
+
+#: src/Admin/MapEditor.php:458
+msgid "Values"
+msgstr ""
+
+#: src/Admin/MapEditor.php:462
+msgid "A label that does not fit its region is left out. A wider map has more of them than a phone."
+msgstr ""
+
+#: src/Admin/MapEditor.php:464
+msgid "Also on regions that are not highlighted"
+msgstr ""
+
+#: src/Admin/MapEditor.php:472
+msgid "Shape"
+msgstr ""
+
+#: src/Admin/MapEditor.php:474
+msgid "Pin"
+msgstr ""
+
+#: src/Admin/MapEditor.php:475
+msgid "Dot"
+msgstr ""
+
+#: src/Admin/MapEditor.php:481
+msgid "On the page"
+msgstr ""
+
+#: src/Admin/MapEditor.php:484
+msgid "Lists of regions and markers"
+msgstr ""
+
+#: src/Admin/MapEditor.php:486
+msgid "Closed, opens on click"
+msgstr ""
+
+#: src/Admin/MapEditor.php:486
+msgid "Open"
+msgstr ""
+
+#: src/Admin/MapEditor.php:486
+msgid "Hidden"
+msgstr ""
+
+#: src/Admin/MapEditor.php:490
+msgid "They stand under the map. On a phone small regions are hard to tap, a list helps there."
+msgstr ""
+
+#: src/Admin/MapEditor.php:493
+msgid "Greatest width, px"
+msgstr ""
+
+#: src/Admin/MapEditor.php:495
+msgid "Empty: as wide as the content of the page."
+msgstr ""
+
+#: src/Admin/MapEditor.php:497
+msgid "Let visitors zoom in"
+msgstr ""
+
+#: src/Admin/MapEditor.php:498
+msgid "Open links in a new tab"
+msgstr ""
+
+#: src/Admin/MapEditor.php:512
+msgid "Nothing changes until you apply the table."
+msgstr ""
+
+#: src/Admin/MapEditor.php:514
+#: src/Admin/NewMapScreen.php:129
+#: templates/map.php:97
+msgid "Close"
+msgstr ""
+
+#: src/Admin/MapEditor.php:521
+msgid "File"
+msgstr ""
+
+#: src/Admin/MapEditor.php:525
+msgid "Or paste cells from a spreadsheet"
+msgstr ""
+
+#: src/Admin/MapEditor.php:529
+msgid "The first line holds the titles of the columns: Name, Latitude, Longitude, Address, Group, Color, Link, Image."
+msgstr ""
+
+#: src/Admin/MapEditor.php:530
+msgid "A region is found by its code or name. The first line can hold the titles of the columns: Region, Value, Group, Color, Text, Link, Image."
+msgstr ""
+
+#: src/Admin/MapEditor.php:535
+msgid "Remove the markers the map has now"
+msgstr ""
+
+#: src/Admin/MapEditor.php:535
+msgid "Remove regions that are not in the table"
+msgstr ""
+
+#: src/Admin/MapEditor.php:541
+#: src/Admin/NewMapScreen.php:164
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/MapEditor.php:542
+#: src/Kernel/Admin/Diagnostics.php:191
+msgid "Apply"
+msgstr ""
+
+#: src/Admin/MapsTab.php:93
+msgid "The map is created. Now choose regions on it."
+msgstr ""
+
+#: src/Admin/MapsTab.php:98
+msgid "The outlines are deleted."
+msgstr ""
+
+#: src/Admin/MapsTab.php:102
+msgid "The copy is created."
+msgstr ""
+
+#: src/Admin/MapsTab.php:103
+msgid "The map is in the trash. Pages with it show nothing in its place."
+msgstr ""
+
+#: src/Admin/MapsTab.php:104
+msgid "The map is restored."
+msgstr ""
+
+#: src/Admin/MapsTab.php:105
+msgid "The map is deleted."
+msgstr ""
+
+#: src/Admin/MapsTab.php:123
+msgid "That did not work. Reload the page and try again."
+msgstr ""
+
+#: src/Admin/MapsTab.php:138
+msgid "Trash"
+msgstr ""
+
+#: src/Admin/MapsTab.php:138
+#: src/Admin/SettingsPage.php:74
+#: src/Admin/SettingsPage.php:132
+msgid "Maps"
+msgstr ""
+
+#: src/Admin/MapsTab.php:141
+msgid "Pages show nothing in place of these maps. WordPress empties the trash after 30 days."
+msgstr ""
+
+#: src/Admin/MapsTab.php:142
+msgid "Add a map to a page with the Region map block or its shortcode."
+msgstr ""
+
+#: src/Admin/MapsTab.php:152
+#: src/Admin/MapsTab.php:163
+#: src/Admin/NewMapScreen.php:38
+msgid "New map"
+msgstr ""
+
+#: src/Admin/MapsTab.php:161
+msgid "The trash is empty."
+msgstr ""
+
+#: src/Admin/MapsTab.php:161
+msgid "There are no maps yet. Choose a country, color its regions and put the map on a page."
+msgstr ""
+
+#. translators: %s: number of maps.
+#: src/Admin/MapsTab.php:175
+#, php-format
+msgid "Trash (%s)"
+msgstr ""
+
+#: src/Admin/MapsTab.php:195
+msgid "Shortcode"
+msgstr ""
+
+#: src/Admin/MapsTab.php:196
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/MapsTab.php:236
+msgid "Restore"
+msgstr ""
+
+#: src/Admin/MapsTab.php:238
+msgid "Delete this map forever? This cannot be undone."
+msgstr ""
+
+#: src/Admin/MapsTab.php:238
+msgid "Delete forever"
+msgstr ""
+
+#: src/Admin/MapsTab.php:240
+msgid "Duplicate"
+msgstr ""
+
+#: src/Admin/MapsTab.php:243
+msgid "This map is used on the site. Pages with it will show nothing in its place. Move it to the trash?"
+msgstr ""
+
+#: src/Admin/MapsTab.php:244
+msgid "To the trash"
+msgstr ""
+
+#. translators: %s: how the last check went, may be empty.
+#: src/Admin/MapsTab.php:263
+#, php-format
+msgid "Data from Google Sheets. %s"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:39
+msgid "The country cannot be changed later, colors and data can."
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:47
+msgid "Screen readers announce it as the title of the map. Empty: the name of the country."
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:51
+msgid "Find a country"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:54
+#: src/Admin/NewMapScreen.php:126
+msgid "Upload outlines"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:66
+msgid "No map with this name."
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:70
+msgid "Create the map"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:87
+msgid "Your outlines"
+msgstr ""
+
+#. translators: %s: number of maps.
+#: src/Admin/NewMapScreen.php:96
+#, php-format
+msgid "Used by %s map"
+msgid_plural "Used by %s maps"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/NewMapScreen.php:104
+msgid "Delete these outlines forever? This cannot be undone."
+msgstr ""
+
+#. translators: %s: name of the outlines.
+#: src/Admin/NewMapScreen.php:107
+#, php-format
+msgid "Delete %s"
+msgstr ""
+
+#. translators: %s: name of the outlines.
+#: src/Admin/NewMapScreen.php:107
+#: assets/dist/manage.js:3
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:127
+msgid "For a country that is not in the list, districts, or your sales areas."
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:136
+msgid "GeoJSON file"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:138
+msgid "Up to 1000 regions with longitude and latitude. The file stays on your computer, only simplified outlines are saved. Check that its license lets you publish it."
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:146
+msgid "Names of regions"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:150
+msgid "Codes of regions"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:152
+msgid "Tables find a region by its code or name."
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:156
+msgid "Leave out remote islands, they make the map small"
+msgstr ""
+
+#: src/Admin/NewMapScreen.php:165
+msgid "Save the outlines"
+msgstr ""
+
+#: src/Admin/Pager.php:22
+msgid "Pages"
+msgstr ""
+
+#. translators: 1: first row on the page, 2: last row on the page, 3: number of rows.
+#: src/Admin/Pager.php:26
+#, php-format
+msgid "%1$d to %2$d of %3$s"
+msgstr ""
+
+#: src/Admin/Pager.php:31
+msgid "Previous"
+msgstr ""
+
+#: src/Admin/Pager.php:34
+msgid "Next"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:133
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:134
+msgid "Diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:142
+msgid "Region Maps"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:143
+msgid "Colors, hints and links for regions"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:147
+#: src/Kernel/Health/SiteHealth.php:129
+msgid "Safe mode"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:149
+msgid "Running"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:155
+msgid "Plugin sections"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:182
+msgid "Maps are off, because the plugin is in safe mode after an error. Nothing is lost."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:184
+#: src/Kernel/Health/ErrorNotice.php:93
+#: src/Kernel/Health/ErrorNotice.php:126
+#: src/Kernel/Health/SiteHealth.php:98
+msgid "Open diagnostics"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:207
+msgid "Saved."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:215
+msgid "Load the styles of the plugin on pages with a map. Turn off if the theme has its own"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:216
+msgid "Delete all maps, settings and logs when the plugin is deleted"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:224
+msgid "General"
+msgstr ""
+
+#: src/Admin/SettingsPage.php:225
+msgid "Changes apply right after saving."
+msgstr ""
+
+#: src/Admin/SettingsPage.php:236
+msgid "Save changes"
+msgstr ""
+
+#: src/Admin/SheetText.php:17
+msgid "This is not a link to a Google sheet."
+msgstr ""
+
+#: src/Admin/SheetText.php:18
+msgid "Google asks to sign in. Open the sheet to anyone with the link."
+msgstr ""
+
+#: src/Admin/SheetText.php:19
+msgid "Google has no such sheet or tab. Check the link."
+msgstr ""
+
+#: src/Admin/SheetText.php:20
+msgid "The sheet is larger than 1 MB."
+msgstr ""
+
+#: src/Admin/SheetText.php:21
+msgid "Google did not answer. Try again later."
+msgstr ""
+
+#: src/Admin/SheetText.php:22
+msgid "Nothing for this map was found in the sheet, the map keeps its data."
+msgstr ""
+
+#. translators: %s: what went wrong.
+#: src/Admin/SheetText.php:33
+#, php-format
+msgid "Markers: %s"
+msgstr ""
+
+#. translators: %s: what went wrong.
+#: src/Admin/SheetText.php:35
+#, php-format
+msgid "Regions: %s"
+msgstr ""
+
+#. translators: %s: time, for example "5 minutes".
+#: src/Admin/SheetText.php:51
+#, php-format
+msgid "Checked %s ago."
+msgstr ""
+
+#. translators: %d: number of lines.
+#: src/Admin/SheetText.php:64
+#, php-format
+msgid "%d line was not understood."
+msgid_plural "%d lines were not understood."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: names of pages.
+#: src/Admin/UsageText.php:40
+#, php-format
+msgid "Used on: %s"
+msgstr ""
+
+#: src/Api/MapsController.php:83
+msgid "This map was deleted or moved to the trash."
+msgstr ""
+
+#: src/Api/MapsController.php:87
+msgid "The map was changed in another window. Save anyway and replace those changes?"
+msgstr ""
+
+#: src/Api/MapsController.php:95
+#: src/Api/OutlinesController.php:46
+#: assets/dist/manage.js:5
+msgid "Enter a name."
+msgstr ""
+
+#: src/Api/MapsController.php:99
+msgid "WordPress could not save the map."
+msgstr ""
+
+#: src/Api/MapsController.php:141
+msgid "Regions found in the file"
+msgstr ""
+
+#: src/Api/MapsController.php:142
+msgid "New on the map"
+msgstr ""
+
+#: src/Api/MapsController.php:143
+msgid "Removed from the map"
+msgstr ""
+
+#: src/Api/MapsController.php:144
+msgid "Highlighted after that"
+msgstr ""
+
+#: src/Api/MapsController.php:159
+msgid "Unknown map."
+msgstr ""
+
+#: src/Api/MapsController.php:193
+msgid "Markers found in the file"
+msgstr ""
+
+#: src/Api/MapsController.php:194
+msgid "Outside this map"
+msgstr ""
+
+#: src/Api/MapsController.php:195
+msgid "Markers after that"
+msgstr ""
+
+#: src/Api/MapsController.php:221
+msgid "Paste a link to a Google sheet first."
+msgstr ""
+
+#: src/Api/MapsController.php:234
+msgid "Regions found in the sheet"
+msgstr ""
+
+#: src/Api/MapsController.php:239
+msgid "Markers found in the sheet"
+msgstr ""
+
+#: src/Api/MapsController.php:295
+msgid "This file cannot be read. Save the table as CSV and try again."
+msgstr ""
+
+#. translators: %d: number of lines.
+#: src/Api/MapsController.php:315
+#, php-format
+msgid "And %d more line."
+msgid_plural "And %d more lines."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: names of columns, separated by commas.
+#: src/Api/MapsController.php:320
+#, php-format
+msgid "Columns that are not used: %s."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:333
+#, php-format
+msgid "Line %1$d: there is no region \"%2$s\" on this map, the line is skipped."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:335
+#, php-format
+msgid "Line %1$d: \"%2$s\" is in the file twice, the last line counts."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:337
+#, php-format
+msgid "Line %1$d: \"%2$s\" is not a number, the value stays as it was."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:339
+#, php-format
+msgid "Line %1$d: \"%2$s\" is not a color like #ff8800, the color stays as it was."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:341
+#, php-format
+msgid "Line %1$d: \"%2$s\" is not a picture from the media library of this site."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:343
+#, php-format
+msgid "Line %1$d: \"%2$s\" is not a link, it should start with https:// or /."
+msgstr ""
+
+#. translators: 1: line number, 2: text of the cell.
+#: src/Api/MapsController.php:345
+#, php-format
+msgid "Line %1$d: \"%2$s\" is not a latitude and longitude, the marker gets no place."
+msgstr ""
+
+#. translators: 1: line number, 2: name of the marker.
+#: src/Api/MapsController.php:347
+#, php-format
+msgid "Line %1$d: \"%2$s\" has no latitude and longitude, set its place on the map."
+msgstr ""
+
+#. translators: %1$d: line number.
+#: src/Api/MapsController.php:349
+#, php-format
+msgid "Line %1$d: the region is not named, the line is skipped."
+msgstr ""
+
+#: src/Api/OutlinesController.php:52
+msgid "The site did not accept these outlines. Choose the file again."
+msgstr ""
+
+#: src/Api/OutlinesController.php:58
+msgid "WordPress could not save the outlines."
+msgstr ""
+
+#: src/Api/StatusController.php:54
+msgid "The status could not be read."
+msgstr ""
+
+#: src/Frontend/ElementorWidget.php:28
+#: src/Frontend/ElementorWidget.php:84
+#: src/Infrastructure/Maps/MapStore.php:43
+#: assets/dist/block.js:1
+msgid "Region map"
+msgstr ""
+
+#: src/Frontend/ElementorWidget.php:99
+msgid "Create or edit maps"
+msgstr ""
+
+#: src/Frontend/ElementorWidget.php:114
+msgid "Choose a map in the settings of the widget. Only editors see this message."
+msgstr ""
+
+#. translators: %d: map number.
+#: src/Frontend/MapOutput.php:149
+#, php-format
+msgid "Map %d does not exist or is in the trash. Only editors see this message."
+msgstr ""
+
+#. translators: 1: region name, 2: its value with the unit.
+#: src/Frontend/MapView.php:95
+#, php-format
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: src/Frontend/MapView.php:192
+msgid "Marker"
+msgstr ""
+
+#. translators: 1: lower bound, 2: upper bound of a legend step.
+#: src/Frontend/MapView.php:274
+#, php-format
+msgid "%1$s to %2$s"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:45
+msgid "World"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:46
+msgid "Europe"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:47
+msgid "United States"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:48
+msgid "Canada"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:49
+msgid "United Kingdom"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:50
+msgid "Germany"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:51
+msgid "Austria"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:52
+msgid "Switzerland"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:53
+msgid "France"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:54
+msgid "Italy"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:55
+msgid "Spain"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:56
+msgid "Poland"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:57
+msgid "Netherlands"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:58
+msgid "Ukraine"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:59
+msgid "France, departments"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:60
+msgid "Italy, provinces"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:61
+msgid "Spain, provinces"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:62
+msgid "Australia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:63
+msgid "New Zealand"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:64
+msgid "Brazil"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:65
+msgid "Mexico"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:66
+msgid "Japan"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:67
+msgid "South Africa"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:68
+msgid "Ireland"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:69
+msgid "Belgium"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:70
+msgid "Denmark"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:71
+msgid "Sweden"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:72
+msgid "Czechia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:73
+msgid "Romania"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:74
+msgid "Portugal"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:75
+msgid "Andorra"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:76
+msgid "United Arab Emirates"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:77
+msgid "Antigua and Barbuda"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:78
+msgid "Albania"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:79
+msgid "Armenia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:80
+msgid "Argentina"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:81
+msgid "Bosnia and Herzegovina"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:82
+msgid "Barbados"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:83
+msgid "Bulgaria"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:84
+msgid "Benin"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:85
+msgid "Brunei"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:86
+msgid "Bolivia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:87
+msgid "Bhutan"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:88
+msgid "Belarus"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:89
+msgid "Belize"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:90
+msgid "Chile"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:91
+msgid "Cameroon"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:92
+msgid "Colombia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:93
+msgid "Costa Rica"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:94
+msgid "Cuba"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:95
+msgid "Cape Verde"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:96
+msgid "Djibouti"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:97
+msgid "Dominica"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:98
+msgid "Dominican Republic"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:99
+msgid "Ecuador"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:100
+msgid "Egypt"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:101
+msgid "Eritrea"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:102
+msgid "Finland"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:103
+msgid "Gabon"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:104
+msgid "Grenada"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:105
+msgid "Gambia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:106
+msgid "Guinea"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:107
+msgid "Greece"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:108
+msgid "Guatemala"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:109
+msgid "Guinea-Bissau"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:110
+msgid "Guyana"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:111
+msgid "Honduras"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:112
+msgid "Croatia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:113
+msgid "Haiti"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:114
+msgid "Hungary"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:115
+msgid "Iraq"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:116
+msgid "Iceland"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:117
+msgid "Jamaica"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:118
+msgid "Jordan"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:119
+msgid "South Korea"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:120
+msgid "Kuwait"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:121
+msgid "Liechtenstein"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:122
+msgid "Sri Lanka"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:123
+msgid "Lesotho"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:124
+msgid "Lithuania"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:125
+msgid "Madagascar"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:126
+msgid "Mongolia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:127
+msgid "Malta"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:128
+msgid "Malaysia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:129
+msgid "Niger"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:130
+msgid "Nigeria"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:131
+msgid "Nicaragua"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:132
+msgid "Peru"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:133
+msgid "Paraguay"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:134
+msgid "Rwanda"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:135
+msgid "Saudi Arabia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:136
+msgid "Singapore"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:137
+msgid "Slovakia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:138
+msgid "Senegal"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:139
+msgid "Suriname"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:140
+msgid "El Salvador"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:141
+msgid "Eswatini"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:142
+msgid "Togo"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:143
+msgid "Thailand"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:144
+msgid "Türkiye"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:145
+msgid "Uruguay"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:146
+msgid "Uzbekistan"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:147
+msgid "Saint Vincent and Grenadines"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:148
+msgid "Venezuela"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:149
+msgid "Zambia"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapCatalogue.php:150
+msgid "Zimbabwe"
+msgstr ""
+
+#. translators: %s: number of regions.
+#: src/Infrastructure/Maps/MapCatalogue.php:184
+#, php-format
+msgid "%s region highlighted"
+msgid_plural "%s regions highlighted"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of markers.
+#: src/Infrastructure/Maps/MapCatalogue.php:189
+#, php-format
+msgid "%s marker"
+msgid_plural "%s markers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Infrastructure/Maps/MapStore.php:42
+msgid "Region maps"
+msgstr ""
+
+#. translators: %s: name of the map that was copied.
+#: src/Infrastructure/Maps/MapStore.php:211
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: src/Infrastructure/Maps/MapUsage.php:95
+msgid "Widgets"
+msgstr ""
+
+#: src/Infrastructure/Maps/OutlineStore.php:39
+#: src/Infrastructure/Maps/OutlineStore.php:40
+msgid "Own outlines"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:90
+msgid "There is no log for this day."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:110
+msgid "Status"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:115
+msgid "Logging and alerts"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:116
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:126
+#: src/Kernel/Admin/Diagnostics.php:228
+msgid "Recent errors"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:131
+msgid "Log"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+#: src/Kernel/Admin/Diagnostics.php:158
+msgid "Safe mode is on"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:146
+msgid "Set in wp-config.php. Storefront features are off until the constant is removed."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "Safe mode is off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:152
+msgid "No repeated errors, every feature runs."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:163
+#, php-format
+msgid "Since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:172
+msgid "Turn it off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:182
+#: src/Kernel/Admin/Diagnostics.php:315
+#: src/Kernel/Health/SiteHealth.php:132
+msgid "Debug logging"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:183
+msgid "Errors and warnings are always logged. Debug logging also records successful steps and switches itself off. Keys and card data are never written."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:202
+msgid "Error digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:203
+msgid "One email a day when critical errors happen, nothing on quiet days."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:210
+msgid "Send the digest"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:213
+msgid "Email"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:229
+msgid "Errors and warnings of the plugin itself, the latest first."
+msgstr ""
+
+#. translators: %d: number of entries the list keeps.
+#: src/Kernel/Admin/Diagnostics.php:232
+#, php-format
+msgid "The list keeps the last %d, a repeat raises the count of its entry."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:245
+msgid "Safe mode is on, set in wp-config.php."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:251
+msgid "The plugin runs normally."
+msgstr ""
+
+#. translators: 1: date and time, 2: where the errors happened
+#: src/Kernel/Admin/Diagnostics.php:260
+#, php-format
+msgid "Safe mode is on since %1$s after repeated errors in %2$s. Storefront features are off."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:269
+msgid "Turn safe mode off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:282
+msgid "Send one email a day when critical errors happen"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:285
+msgid "Send to"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Admin/Diagnostics.php:302
+#: src/Kernel/Health/SiteHealth.php:118
+#, php-format
+msgid "On until %s"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:308
+#: src/Kernel/Health/SiteHealth.php:121
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "Off"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:309
+msgid "On for 1 hour"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:310
+msgid "On for 24 hours"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:311
+msgid "On for 7 days"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:317
+#: src/Kernel/Health/SiteHealth.php:115
+msgid "On, set in wp-config.php"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:337
+msgid "No errors or warnings so far."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:354
+#: src/Kernel/Admin/Diagnostics.php:363
+msgid "Time"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:355
+#: src/Kernel/Admin/Diagnostics.php:364
+msgid "Level"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:356
+#: src/Kernel/Admin/Diagnostics.php:365
+msgid "Message"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:357
+#: src/Kernel/Admin/Diagnostics.php:366
+msgid "Times"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:371
+msgid "Pages of recent errors"
+msgstr ""
+
+#. translators: 1: first entry on the page, 2: last entry on the page, 3: number of entries.
+#: src/Kernel/Admin/Diagnostics.php:375
+#, php-format
+msgid "Entries %1$d to %2$d of %3$d"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:381
+msgid "Newer"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:384
+msgid "Older"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:392
+msgid "Clear the list"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:409
+msgid "The log is kept by WooCommerce."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:411
+msgid "Open WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:420
+msgid "The log is empty."
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:433
+msgid "Day"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:439
+msgid "Show"
+msgstr ""
+
+#: src/Kernel/Admin/Diagnostics.php:440
+msgid "Download"
+msgstr ""
+
+#. translators: 1: plugin name, 2: technical error message
+#: src/Kernel/BootFailure.php:30
+#, php-format
+msgid "%1$s could not start and is switched off. The rest of the site keeps working. Error: %2$s"
+msgstr ""
+
+#. translators: 1: site name, 2: plugin name
+#: src/Kernel/Health/ErrorDigest.php:79
+#, php-format
+msgid "[%1$s] %2$s reported critical errors"
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: list of errors, 4: link to the diagnostics screen
+#: src/Kernel/Health/ErrorDigest.php:86
+#, php-format
+msgid ""
+"%1$s logged %2$d critical error in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgid_plural ""
+"%1$s logged %2$d critical errors in the last day.\n"
+"\n"
+"%3$s\n"
+"\n"
+"Details and the log: %4$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name, 2: number of errors, 3: latest error message
+#: src/Kernel/Health/ErrorNotice.php:79
+#, php-format
+msgid "%1$s logged %2$d error in the last 24 hours. Latest: %3$s"
+msgid_plural "%1$s logged %2$d errors in the last 24 hours. Latest: %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Kernel/Health/ErrorNotice.php:95
+msgid "Dismiss"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/ErrorNotice.php:119
+#, php-format
+msgid "%s is in safe mode after repeated errors. Its storefront features are off, the rest of the site works. Check the diagnostics, fix the cause and turn safe mode off."
+msgstr ""
+
+#: src/Kernel/Health/ErrorNotice.php:137
+msgid "Debug logging is on, set in wp-config.php."
+msgstr ""
+
+#. translators: %s: date and time
+#: src/Kernel/Health/ErrorNotice.php:141
+#, php-format
+msgid "Debug logging is on until %s."
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:69
+#, php-format
+msgid "%s reports no errors"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:71
+#, php-format
+msgid "%s reported errors in the last 24 hours"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/Kernel/Health/SiteHealth.php:73
+#, php-format
+msgid "%s reported warnings in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:76
+msgid "The plugin keeps its own log of errors and warnings."
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:79
+msgid "Safe mode is on: storefront features are off until the cause is fixed and safe mode is turned off on the diagnostics screen."
+msgstr ""
+
+#. translators: %s: error message
+#: src/Kernel/Health/SiteHealth.php:85
+#, php-format
+msgid "Latest: %s"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:127
+msgid "Version"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:130
+msgid "On"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:134
+msgid "Log location"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:135
+msgid "WooCommerce logs"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:139
+msgid "Errors in the last 24 hours"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:143
+msgid "Latest warning or error"
+msgstr ""
+
+#: src/Kernel/Health/SiteHealth.php:144
+#: assets/dist/manage.js:4
+msgid "None"
+msgstr ""
+
+#. translators: %d: number of days.
+#: src/Kernel/Privacy.php:47
+#, php-format
+msgid "The plugin keeps a technical log of errors and warnings so the administrators can fix problems. The log holds numbers of maps and error messages. It does not hold data of visitors, names of people or email addresses. Log entries are deleted after %d day."
+msgid_plural "The plugin keeps a technical log of errors and warnings so the administrators can fix problems. The log holds numbers of maps and error messages. It does not hold data of visitors, names of people or email addresses. Log entries are deleted after %d days."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: list of user roles.
+#: src/Kernel/Privacy.php:62
+#, php-format
+msgid "Only users with these roles can read the logs: %s."
+msgstr ""
+
+#: src/Requirements.php:73
+msgid "Plugin cannot be activated"
+msgstr ""
+
+#. translators: 1: plugin name, 2: comma separated list of requirements
+#: src/Requirements.php:99
+#, php-format
+msgid "%1$s is not running. It needs %2$s."
+msgstr ""
+
+#: templates/map.php:33
+msgid "Show markers"
+msgstr ""
+
+#: templates/map.php:34
+msgid "All"
+msgstr ""
+
+#. translators: %s: number of places.
+#: templates/map.php:122
+#, php-format
+msgid "List of places (%s)"
+msgstr ""
+
+#: templates/map.php:126
+msgid "Find a place"
+msgstr ""
+
+#: templates/map.php:140
+#: templates/map.php:166
+msgid "Nothing found."
+msgstr ""
+
+#. translators: %s: number of regions.
+#: templates/map.php:148
+#, php-format
+msgid "List of regions (%s)"
+msgstr ""
+
+#: assets/dist/block.js:1
+msgid "Choose a map"
+msgstr ""
+
+#: assets/dist/block.js:1
+msgid "Edit map"
+msgstr ""
+
+#: assets/dist/block.js:1
+msgid "There are no maps yet. Create one in Fluko Maps first."
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Replace"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "link"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "text"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Picture of the hint"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Choose"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Without a name"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "No place yet"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Outside the map"
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Enter latitude and longitude, for example 50.4501, 30.5234."
+msgstr ""
+
+#: assets/dist/manage.js:1
+#: assets/dist/manage.js:5
+msgid "A link starts with https:// or /."
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "Copied"
+msgstr ""
+
+#: assets/dist/manage.js:1
+#: assets/dist/manage.js:7
+msgid "The site did not answer. Check the connection and try again."
+msgstr ""
+
+#: assets/dist/manage.js:1
+msgid "There are unsaved changes"
+msgstr ""
+
+#. translators: %s: name of a group.
+#: assets/dist/manage.js:2
+#, js-format
+msgid "Color of the group: %s"
+msgstr ""
+
+#: assets/dist/manage.js:2
+msgid "Name of the group"
+msgstr ""
+
+#. translators: %s: name of a group.
+#: assets/dist/manage.js:3
+#, js-format
+msgid "Delete the group: %s"
+msgstr ""
+
+#. translators: %d: number of a new group.
+#: assets/dist/manage.js:4
+#, js-format
+msgid "Group %d"
+msgstr ""
+
+#. translators: %d: number of regions.
+#: assets/dist/manage.js:5
+#, js-format
+msgid "%d region chosen"
+msgid_plural "%d regions chosen"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/dist/manage.js:5
+msgid "Different"
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "Enter a number, for example 12.5."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "Nothing to show here."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "There are too many groups."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "A color looks like #ff8800."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "Paste the address of a Google sheet, it starts with https://docs.google.com/spreadsheets/."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "Asking Google"
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "Saving"
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "This is not a GeoJSON file."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "This is a TopoJSON file. Convert it to GeoJSON first."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "The file has no regions: polygons are needed, not points or lines."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "The file uses other coordinates. Export it again with longitude and latitude (WGS 84, EPSG:4326)."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "The file has more than 1000 regions. Leave only the part you need."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "The outlines are too detailed for a page. Simplify them or leave fewer regions."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "The file could not be read."
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "Drawing the map"
+msgstr ""
+
+#: assets/dist/manage.js:5
+msgid "For example"
+msgstr ""
+
+#. translators: %d: number of objects in a file.
+#: assets/dist/manage.js:6
+#, js-format
+msgid "Objects without an area, left out: %d"
+msgstr ""
+
+#. translators: %d: number of megabytes.
+#: assets/dist/manage.js:7
+#, js-format
+msgid "The file is larger than %d MB. Simplify it first."
+msgstr ""
+
+#: assets/dist/manage.js:7
+msgid "Reading the file"
+msgstr ""
+
+#: assets/dist/manage.js:7
+msgid "No names"
+msgstr ""
+
+#: assets/dist/manage.js:7
+msgid "Number them"
+msgstr ""
+
+#: blocks/map/block.json
+msgctxt "block title"
+msgid "Region map"
+msgstr ""
+
+#: blocks/map/block.json
+msgctxt "block description"
+msgid "A map of the world or a country with colored regions, hints and links."
+msgstr ""
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr ""
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "region"
+msgstr ""
+
+#: blocks/map/block.json
+msgctxt "block keyword"
+msgid "country"
+msgstr ""
